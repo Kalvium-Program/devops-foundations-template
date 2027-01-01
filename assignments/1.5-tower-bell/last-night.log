@@ -1,0 +1,8 @@
+02:59 INFO Clock tower check finished
+02:59 INFO Main power available
+03:00 INFO Bell started with RING_HOUR=3
+03:00 WARN Backup battery is low
+03:00 INFO Schedule selected from RING_HOUR
+03:00 INFO Scheduled ring fired at 03:00
+03:01 INFO Bell stopped
+03:02 INFO Run log closed
