@@ -1,0 +1,6 @@
+Town postal record — verified source for this exercise
+All addresses and postal codes are fictional.
+
+Household | Street address       | Postal code
+Rao       | 14 Maple Street      | 540101
+Mehta     | 14 Maple Street East | 540102
